@@ -1,0 +1,115 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Student resources and campus map for Victoria University.">
+  <title>Explore Victoria University | Campus and Resources</title>
+  <link rel="stylesheet" href="orientation.css">
+</head>
+<body>
+  <a class="skip-link" href="#resources">Skip to student resources</a>
+
+  <header class="site-header" id="top">
+    <div class="topbar">
+      <a class="brand" href="orientation.html">
+        <span class="logo" aria-hidden="true">VU</span>
+        <span class="brand-text">
+          <strong>Victoria University</strong>
+          <small>Orientation and Student Support Hub</small>
+        </span>
+      </a>
+
+      <nav class="main-nav" aria-label="Page links">
+        <ul>
+          <li><a href="orientation.html">Orientation Guide</a></li>
+          <li><a href="#resources">Resources</a></li>
+          <li><a href="#map">Campus Map</a></li>
+        </ul>
+      </nav>
+    </div>
+
+    <div class="hero">
+      <div>
+        <h1>Explore Victoria University</h1>
+        <p>Access important student resources and explore our campus.</p>
+        <div class="hero-buttons">
+          <a class="btn" href="#resources">View Resources</a>
+          <a class="btn btn-outline" href="orientation.html">Back to the Guide</a>
+        </div>
+      </div>
+      <img src="images/hero-campus.png" alt="Illustration of the university main building with a clock tower and students walking across the lawn" width="1200" height="720">
+    </div>
+  </header>
+
+  <main>
+    <section class="info-section" id="resources">
+      <div class="section-head">
+        <span class="icon" aria-hidden="true">
+          <svg viewBox="0 0 24 24"><rect x="4" y="3" width="16" height="18" rx="2"></rect><path d="M8 8h8M8 12h8M8 16h5"></path></svg>
+        </span>
+        <h2>Student Resources</h2>
+      </div>
+      <p>Choose a resource below. It opens in the frame on this page, so you stay on the campus page.</p>
+
+      <nav class="resource-nav" aria-label="Student resources">
+        <ul>
+          <li><a class="btn btn-navy" href="ai-training.html" target="resourceFrame">Free AI Training</a></li>
+          <li><a class="btn btn-navy" href="programmes.html" target="resourceFrame">Programmes</a></li>
+          <li><a class="btn btn-navy" href="hesfs.html" target="resourceFrame">HESFS Loans</a></li>
+        </ul>
+      </nav>
+
+      <iframe class="frame" name="resourceFrame" src="ai-training.html" width="800" height="420" title="Student resource viewer. It shows the page you choose from the three buttons above."></iframe>
+    </section>
+
+    <section class="info-section" id="map">
+      <div class="section-head">
+        <span class="icon" aria-hidden="true">
+          <svg viewBox="0 0 24 24"><path d="M12 21s7-6.2 7-11a7 7 0 0 0-14 0c0 4.8 7 11 7 11z"></path><circle cx="12" cy="10" r="2.5"></circle></svg>
+        </span>
+        <h2>Campus Map</h2>
+      </div>
+      <p>Use the map to find the University and plan your journey to campus.</p>
+      <iframe class="frame" src="https://www.google.com/maps?q=Victoria+University,+1-13+Jinja+Road,+Kampala&amp;output=embed" width="800" height="400" title="Google map showing the location of Victoria University in Kampala" loading="lazy" referrerpolicy="no-referrer-when-downgrade" allowfullscreen></iframe>
+    </section>
+
+    <section class="info-section note-card" id="privacy">
+      <div class="section-head">
+        <span class="icon" aria-hidden="true">
+          <svg viewBox="0 0 24 24"><path d="M12 3l8 3v6c0 4.5-3.4 7.8-8 9-4.6-1.2-8-4.5-8-9V6z"></path><path d="M9 12l2 2 4-4"></path></svg>
+        </span>
+        <h2>Privacy and Security</h2>
+      </div>
+      <p>When this page shows the map, your browser also connects to the map provider's servers. The provider may collect details such as your IP address without you noticing. Uganda's Data Protection and Privacy Act, 2019 expects personal data to be collected lawfully, with consent or a clear notice, and kept secure. So the University should tell students about embedded third-party content, use only trusted sources and serve the hub over HTTPS.</p>
+      <p class="back-top"><a href="#top">Back to Top</a></p>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="footer-grid">
+      <div>
+        <h2>Victoria University</h2>
+        <p>Orientation and Student Support Hub for new students.</p>
+        <p>Address: <span class="placeholder">[add campus address]</span></p>
+      </div>
+      <div>
+        <h2>Quick links</h2>
+        <ul>
+          <li><a href="orientation.html">Orientation Guide</a></li>
+          <li><a href="orientation.html#registration">Registration</a></li>
+          <li><a href="orientation.html#fees">Fees and HESFS Loans</a></li>
+          <li><a href="orientation.html#guild">Student Guild and Contacts</a></li>
+        </ul>
+      </div>
+      <div>
+        <h2>Student support</h2>
+        <p>Need help? Visit the Student Affairs Office or ask the Student Guild.</p>
+        <p>Phone: <span class="placeholder">[add phone number]</span></p>
+        <p>Email: <span class="placeholder">[add email address]</span></p>
+      </div>
+    </div>
+    <p class="copyright">&copy; 2026 Victoria University. All rights reserved. This hub is a student prototype.</p>
+  </footer>
+</body>
+</html>
